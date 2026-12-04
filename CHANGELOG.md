@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/SerialBox/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([6101a13](https://www.github.com/JaCraig/SerialBox/commit/6101a134922bb246cb78290645289a996c923298))
+
+### Other
+
+* Merge pull request #165 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([ad2b8ab](https://www.github.com/JaCraig/SerialBox/commit/ad2b8ab12f7a893901ee0a92ed00873471df10fc))
+* Change Dependabot workflow trigger to pull_request ([75441c5](https://www.github.com/JaCraig/SerialBox/commit/75441c54a07c6f5ee2385c2d2a43a2030bb93231))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/SerialBox/releases/tag/v6.0.0) (2026-11-14)
 
